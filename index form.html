@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Phone Store Of Cambodai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .snap-x-mandatory {
+            scroll-snap-type: x mandatory;
+        }
+
+        .snap-center {
+            scroll-snap-align: center;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href class="text-2xl font-bold text-indigo-600">
+                    Phone store
+                </a>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href class="text-gray-600 hover:text-indigo-600 transition duration-150 text-2xl">Home</a>
+                    <a href class="text-gray-600 hover:text-indigo-600 transition duration-150 text-2xl">Shop Phones</a>
+                    <a href class="text-gray-600 hover:text-indigo-600 transition duration-150 text-2xl">Accessories</a>
+                    <a hre  class="text-gray-600 hover:text-indigo-600 transition duration-150 text-2xl">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-indigo-600 p-2 rounded-full hover:bg-gray-100 transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <button
+                        class="text-gray-600 hover:text-indigo-600 p-2 rounded-full hover:bg-gray-100 transition relative">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                            </path>
+                        </svg>
+                        <span
+                            class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 -translate-y-1/2 bg-red-600 rounded-full">3</span>
+                    </button>
+
+                    <button
+                        class="text-gray-600 hover:text-indigo-600 p-2 rounded-full hover:bg-gray-100 transition md:hidden">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-indigo-600 text-white py-20">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-6xl sm:text-2xl lg:text-6xl font-extrabold leading-tight mb-4">
+                        Phone store 
+                    </h1>
+                    <p class="text-indigo200 text-xl mb-6">
+                        You can choose now.
+                    </p>
+                    <a href="#featured"
+                        class="inline-block bg-white text-indigo-600 font-semibold py-3 px-6 rounded-lg shadow-xl hover:bg-gray-100 transition duration-300 transform hover:scale-105 ">
+                        Shop Now
+                    </a>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div
+                        class="w-64 h-64 bg-indigo-500 rounded-lg flex items-center justify-center text-center text-indigo-200 p-4">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured" class="py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-gray-900 text-center mb-10">
+                    🔥Check out our most popular smartphones🔥
+                </h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition duration-300 hover:shadow-xl">
+                        <div class="h-48 w-full bg-gray-200 flex items-center justify-center text-gray-500 text-sm">
+                            Click buy
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">iPhone Ari</h3>
+                            <p class="text-sm text-gray-500 mb-4">good for you buy.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-indigo-600">$999</span>
+                                <button
+                                    class="bg-indigo-500 text-white text-sm py-2 px-4 rounded-full hover:bg-indigo-600 transition">
+                                    Buy Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition duration-300 hover:shadow-xl">
+                        <div class="h-48 w-full bg-gray-200 flex items-center justify-center text-gray-500 text-sm">
+                            Click buy
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">iPhone XS Max</h3>
+                            <p class="text-sm text-gray-500 mb-4">good for you buy.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-indigo-600">$499</span>
+                                <button
+                                    class="bg-indigo-500 text-white text-sm py-2 px-4 rounded-full hover:bg-indigo-600 transition">
+                                    Buy Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition duration-300 hover:shadow-xl">
+                        <div class="h-48 w-full bg-gray-200 flex items-center justify-center text-gray-500 text-sm">
+                            Click buy
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">OPPO Find X9 Pro</h3>
+                            <p class="text-sm text-gray-500 mb-4">good for you buy.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-indigo-600">$749</span>
+                                <button
+                                    class="bg-indigo-500 text-white text-sm py-2 px-4 rounded-full hover:bg-indigo-600 transition">
+                                    Buy Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition duration-300 hover:shadow-xl">
+                        <div class="h-48 w-full bg-gray-200 flex items-center justify-center text-gray-500 text-sm">
+                            Click buy
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Vivo X200</h3>
+                            <p class="text-sm text-gray-500 mb-4">good for you buy.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-indigo-600">$899</span>
+                                <button
+                                    class="bg-indigo-500 text-white text-sm py-2 px-4 rounded-full hover:bg-indigo-600 transition">
+                                    Buy Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-200 py-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-3">
+                    Buy a new phone!
+                </h2>
+                <p class="text-gray-600 mb-6 text-pink-500">
+                    Sign up for our newsletter to get the latest releases and discounts delivered straight to your
+                    inbox.
+                </p>
+
+                <form class="max-w-xl mx-auto flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <input type="email" placeholder="Enter your email address" required
+                        class="w-full sm:w-2/3 px-5 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
+                        aria-label="Email for newsletter signup">
+
+                    <button type="submit"
+                        class="w-full sm:w-1/3 bg-indigo-600 text-white font-semibold py-3 px-5 rounded-lg shadow-md hover:bg-indigo-700 transition duration-150">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact us</h4>
+                    <p class="text-sm text-red-600">Your trusted source for the latest mobile technology.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href class="text-red-600 hover:text-white transition">About Us</a></li>
+                        <li><a href class="text-red-600 hover:text-white transition">FAQ</a></li>
+                        <li><a href class="text-red-600 hover:text-white transition">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Customer Service</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href class="text-red-600 hover:text-white transition">Contact Us</a></li>
+                        <li><a href class="text-red-600 hover:text-white transition">Returns</a></li>
+                        <li><a href class="text-red-600 hover:text-white transition">My Account</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href class="text-red-600 hover:text-indigo-400 transition">FB</a>
+                        <a href class="text-red-600 hover:text-indigo-400 transition">TW</a>
+                        <a href class="text-red-600 hover:text-indigo-400 transition">IG</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-red-600 mt-9 pt-8 text-center text-sm text-gray-400">
+                &copy; 2025 THEAN Mobile Store.
+            </div>
+        </div>
+    </footer>
+</body>
+
